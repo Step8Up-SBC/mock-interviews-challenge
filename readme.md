@@ -18,6 +18,12 @@ It's time to work on your interview skills! In this exercise, you'll practice bo
 
 Good luck and make every interaction count!
 
+### Job Listings
+
+- [Web Developer jobs in Hampshire (Indeed)](https://uk.indeed.com/jobs?q=web+developer&l=hampshire&radius=25&from=searchOnDesktopSerp&vjk=f52ebce4875f743b)
+- [Job Posting on Indeed (fb653a… jk)](https://uk.indeed.com/rc/clk?jk=fb653a4726807431&bb=xArQ3A4Ea4XPKwr75F6AKgi0OKezzF9iycSZ4BCd4TpvxUXY6K5Y8ZTufErxApbVwVqh1cFINwCDrt00yu_ayIX2h7qCpIlIphhCccZnKlU_DwZwqxwkk33sKUt8rVhUooyyxuxFmCtkpvsMDMsn7Q%3D%3D&xkcb=SoDq67M3uh3GARS2iJ0LbzkdCdPP&fccid=734d96a65c637c61&vjs=3)
+- [Junior Software Engineer Posting on Indeed (0cda371… jk)](https://uk.indeed.com/rc/clk?jk=0cda37165aed80dc&bb=xArQ3A4Ea4XPKwr75F6AKvEDVoOAOpDZhnIPoDZpJWvgnLqaT9G9lGPg0UaCExS8XoXAAcSOGfKAmBXAfU6KM0Q4qZF39rxje4ifK1kp7Ac7gzoYtVLQ1bdu2PIhs562N6W9uGBb3Mbt4nF_-kEgsQ%3D%3D&xkcb=SoD567M3uh3GARS2iJ0PbzkdCdPP&fccid=3887b7db8d1365a3&cmp=IDDQD-Ltd&ti=Junior+Software+Engineer&vjs=3)
+
 ---
 
 ## Key Learnings
